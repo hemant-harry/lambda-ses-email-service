@@ -1,7 +1,4 @@
-<!--
-title: 'AWS NodeJS Example'
-description: 'This template demonstrates how to deploy a NodeJS function running on AWS Lambda using the traditional Serverless Framework.'
-layout: Doc# Serverless Email Service on AWS
+# Serverless Email Service on AWS
 
 A serverless email application built using **AWS Lambda**, **Amazon API Gateway**, **Amazon SES**, **Serverless Framework**, and **Next.js**.
 
@@ -176,9 +173,3 @@ Through this project I learned:
 Hemant Harry
 
 GitHub: https://github.com/hemant-harry
-framework: v3
-platform: AWS
-language: nodeJS
-priority: 1
-authorLink: 'https://github.com/serverless'
--->
