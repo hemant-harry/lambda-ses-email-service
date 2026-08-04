@@ -1,0 +1,4 @@
+node_modules/
+.serverless/
+mymailform/node_modules/
+mymailform/.next/
